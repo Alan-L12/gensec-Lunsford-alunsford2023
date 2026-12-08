@@ -1,0 +1,9 @@
+﻿Dec 08 02:14:01 web-prod-01 sshd[4102]: Failed password for invalid user admin from 45.33.32.156 port 51234 ssh2
+Dec 08 02:14:03 web-prod-01 sshd[4104]: Failed password for root from 45.33.32.156 port 51238 ssh2
+Dec 08 02:14:05 web-prod-01 sshd[4106]: Failed password for ubuntu from 45.33.32.156 port 51240 ssh2
+Dec 08 02:14:07 web-prod-01 sshd[4108]: Failed password for postgres from 45.33.32.156 port 51245 ssh2
+Dec 08 02:14:09 web-prod-01 sshd[4110]: Failed password for deploy from 45.33.32.156 port 51249 ssh2
+Dec 08 02:15:22 web-prod-01 sshd[4150]: Accepted publickey for alunsford from 192.168.1.45 port 60112 ssh2
+Dec 08 02:18:44 web-prod-01 sshd[4199]: Failed password for root from 185.220.101.4 port 44120 ssh2
+Dec 08 02:18:46 web-prod-01 sshd[4201]: Failed password for admin from 185.220.101.4 port 44122 ssh2
+Dec 08 02:19:10 web-prod-01 app[8821]: WARNING exposed credential detected in outbound payload: key_id=AKIAIOSFODNN7EXAMPLE
